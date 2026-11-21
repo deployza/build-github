@@ -7,7 +7,7 @@ to use it: [README.md](README.md).
 
 This is an `ops` repo (`dz/project.yaml`): ai-harness's `ops-standards` rules (`OPS-`)
 apply, with its general and security rules, and the design rules (`BLD-`) of
-ai-blueprints' `build` area (`ai-blueprints:docs/design/build/overview.md`), which it
+design-platform's `build` area (`design-platform:docs/design/build/overview.md`), which it
 names under `designs:`. They cover secrets, cloud commands, installing and shell
 scripts across the `Build/` repos; this file keeps only what's true of this repo.
 **The check** is `bash check.sh` (`commands.build`): every script parses. It runs
