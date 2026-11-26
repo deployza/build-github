@@ -10,11 +10,17 @@ details.
 
 ## Where it runs
 
-As root on the VMs that read private repos: `src-context-vm`, through build-ops' `github`
-unit (with `--store`), and `ops-vm`, configured by hand once. VMs clone `main` unpinned, so
-a push to `main` is live at once.
+As root on the VMs that read private repos. VMs clone `main` unpinned, so a push to `main`
+is live at once.
+
+- **`src-context-vm`**, through build-ops' `github` unit (`vm/src-context-vm/github.sh`, with
+  `--store`). There dz-context reads repos through the GitHub API with tokens from
+  `github-token`, and mcp-refresh and apidocs-publish use git and `github-token`.
+- **`ops-vm`**, configured by hand once with `github-app.sh` (no `--store`). It has no unit,
+  so a change here reaches it only when someone re-runs that.
 
 ## How it fits
 
 It hands out GitHub credentials, so every change here is a change to who can read the
-org's private repos. The design's `ops-execution.md` says how the VMs are reached.
+org's private repos. `design-platform:docs/design/operations/execution.md` says how the VMs
+are reached.
