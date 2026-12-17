@@ -6,7 +6,7 @@ set -euo pipefail
 # whose id and private key are kept in Secret Manager.
 #
 #   sudo bash github-app.sh [--app-id-secret ID] [--key-secret ID] [--org ORG] \
-#       [--repos build-ops,www-apidocs] [--project dz-devops] [--store] [--check deployza/build-ops]
+#       [--repos build-ops,infra-docs] [--project dz-devops] [--store] [--check deployza/build-ops]
 #
 #   --app-id-secret  Secret Manager id holding the App ID (or Client ID).
 #                    Default: github-app-id.
