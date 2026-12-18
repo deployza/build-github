@@ -15,7 +15,7 @@ is live at once.
 
 - **`src-context-vm`**, through build-ops' `github` unit (`vm/src-context-vm/github.sh`, with
   `--store`). There dz-context reads repos through the GitHub API with tokens from
-  `github-token`, and mcp-refresh and apidocs-publish use git and `github-token`.
+  `github-token`, and mcp-refresh uses git and `github-token`.
 - **`ops-vm`**, configured by hand once with `github-app.sh` (no `--store`). It has no unit,
   so a change here reaches it only when someone re-runs that.
 
