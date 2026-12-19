@@ -20,7 +20,8 @@ offline and writes nothing.
   credential.
 - **It runs as root and hands out GitHub credentials.** Treat every change as a
   change to who can read the org's private repos. VMs clone `main` unpinned
-  (build-ops' `github` unit), so `main` is live the moment it is pushed.
+  (build-ops' `github` and `infra-zookeeper` units), so `main` is live the moment
+  it is pushed.
 - **No `set -x`, anywhere (OPS-04).** Every script holds or prints a credential.
 - **A secret is never an argument (SEC-82).**
 - **`github-token` is the only reader of secrets.** The configure scripts'

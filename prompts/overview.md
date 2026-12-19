@@ -18,6 +18,9 @@ is live at once.
   `github-token`, and mcp-refresh uses git and `github-token`.
 - **`ops-vm`**, configured by hand once with `github-app.sh` (no `--store`). It has no unit,
   so a change here reaches it only when someone re-runs that.
+- **`dev-vm`**, through build-ops' `infra-zookeeper` unit (`github-app.sh --repos
+  infra-zookeeper-data`, no `--store`). There infra-zookeeper reads infra-zookeeper-data
+  through git, with the App's secrets read on every git call as dev-vm's service account.
 
 ## How it fits
 
